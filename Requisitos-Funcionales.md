@@ -1,7 +1,14 @@
-|RF-001|Reserva de una habitación|
-Pago de la reserva
-Check-in online
-Gestión de disponibilidad
-Opiniones y calificaciones
-Notificaciones y recordatorios
-7Registro de datos 
+|RF-001|
+|Reserva de una habitación|
+|RF-002|
+|Pago de la reserva|
+|RF-003|
+|Check-in online|
+|RF-004|
+|Gestión de disponibilidad|
+|RF-005|
+|Opiniones y calificaciones|
+|RF-006|
+|Notificaciones y recordatorios|
+|RF-007|
+|Registro de datos| 
