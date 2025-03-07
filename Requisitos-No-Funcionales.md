@@ -1,5 +1,5 @@
-#1.Asegurar identidad (Seguridad):
-##El sistema debe garantizar la identidad de los usuarios que ingresan a realizar operaciones en el sistema.
+#|1.Asegurar identidad (Seguridad):|
+##|El sistema debe garantizar la identidad de los usuarios que ingresan a realizar operaciones en el sistema.|
 
 #2.Alta disponibilidad (Disponibilidad):
 ##El sistema debe garantizar una disponibilidad del 99.9% con tiempos de inactividad no mayores a 5 minutos al mes.
