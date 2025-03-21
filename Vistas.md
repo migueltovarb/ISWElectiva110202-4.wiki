@@ -6,3 +6,5 @@
 ![image](https://github.com/user-attachments/assets/cbf11419-f38f-48ae-80ae-ef91ceb67ade)
 # Diagrama de desarrollo
 ![diagrama](https://github.com/user-attachments/assets/e5b5e416-dd28-4b3e-b97a-f43cd689a5a1)
+# Diagrama de Informacion
+![Diagrama de informacion](https://github.com/user-attachments/assets/0752e4be-47e9-4144-9ac2-b669b6814c16)
