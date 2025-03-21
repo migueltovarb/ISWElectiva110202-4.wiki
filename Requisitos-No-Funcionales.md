@@ -6,7 +6,7 @@
 | 4 | Separación de capas | Modificabilidad | La arquitectura del sistema debe estar basada en una separación clara entre presentación, lógica de negocio y acceso a datos para facilitar cambios en cada capa sin afectar las demás. |
 | 5 | Integración con plataformas de pago | Interoperabilidad | El sistema debe permitir la integración con múltiples plataformas de pago. |
 | 6 | Métodos de pago seguros | Confiabilidad | El sistema debe tener en la forma de pagos PayPal. |
-| 7 | Despliegue en Azure | Desplegabilidad | El sistema debe ser desplegado en Microsoft Azure, permitiendo un despliegue continuo. |
+| 7 | Despliegue en Azure | Desplegabilidad | El sistema debe ser desplegado en Microsoft Azure, permitiendo un despliegue continuo y escalable. |
 | 8 | Optimización de consultas | Eficiencia energética | El sistema debe optimizar el consumo de recursos en el servidor mediante la gestión eficiente de las consultas a la base de datos, reduciendo cargas innecesarias y liberando recursos inactivos para minimizar el consumo energético. |
 | 9 | Facilidad de uso | Usabilidad | El sistema debe contar con una interfaz intuitiva que permita a los usuarios completar una reserva en menos de 3 pasos, sin necesidad de capacitación previa. |
 
