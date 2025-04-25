@@ -7,3 +7,4 @@
 | RF-005 | Opiniones y calificaciones |
 | RF-006 | Notificaciones y recordatorios |
 | RF-007 | Registro de datos |
+| RF-008 | Gestión de Habitaciónes |
